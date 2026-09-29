@@ -19,19 +19,19 @@
 		"check:export": "ts-unused-exports tsconfig.json"
 	},
 	"dependencies": {
-		"@orpc/client": "1.15.0",
-		"@orpc/server": "1.15.0",
-		"@orpc/tanstack-query": "^1.15.0",
-		"@tanstack/react-query": "^5.102.8",
-		"react": "^19.2.8",
-		"react-dom": "^19.2.8",
-		"wouter": "^3.11.0",
-		"zod": "^4.5.4"
+		"@orpc/client": "1.15.4",
+		"@orpc/server": "1.15.4",
+		"@orpc/tanstack-query": "^1.15.4",
+		"@tanstack/react-query": "^5.104.0",
+		"react": "^19.3.0",
+		"react-dom": "^19.3.0",
+		"wouter": "^3.12.0",
+		"zod": "^4.6.5"
 	},
 	"devDependencies": {
-		"@types/bun": "^1.4.1",
-		"@types/react": "^19.2.18",
-		"@types/react-dom": "^19.2.7",
+		"@types/bun": "^1.4.2",
+		"@types/react": "^19.3.0",
+		"@types/react-dom": "^19.3.0",
 		"typescript": "^7.0.2"
 	}
 }
