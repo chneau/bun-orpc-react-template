@@ -29,9 +29,11 @@ A lightweight, full-stack template using **Bun**, **oRPC**, **React 19**,
    ```
 
 2. **Run Dev Server** (Hot Reloading)
+
    ```bash
    bun dev
    ```
+
    Visit `http://localhost:3000`
 
 ## 📂 Structure
